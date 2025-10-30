@@ -1,0 +1,4 @@
+@import "tailwindcss/preflight"; /* Optional: Resets default styles */
+@import "tailwindcss"; /* Core Tailwind utilities */
+
+/* Your custom CSS goes here */
